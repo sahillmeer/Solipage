@@ -1,0 +1,27 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing, keystores & secrets
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+signing.properties
+keystore.properties
+google-services.json
+*.env
+.env*
+!.env.example
