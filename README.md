@@ -90,9 +90,17 @@ The main interface uses a floating glass-style bottom navigation dock with swipe
 
 ## Screenshots
 
-<!-- SCREENSHOTS PLACEHOLDER: Genuine device screenshots will be inserted directly here before or after publishing v0.1.0. -->
+Genuine screenshots captured directly from Solipage `v0.1.0` on Android:
 
-*Screenshots from a physical Android device will be added directly to this section.*
+| Home | Library | PDF Reader & Highlighting | Reading Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/33002758-0474-470a-b5ac-e5a8df80e12a" width="210" alt="Solipage Home screen" /> | <img src="https://github.com/user-attachments/assets/2e3719f4-3809-43f4-8194-1922679cd5ad" width="210" alt="Solipage Library screen" /> | <img src="https://github.com/user-attachments/assets/67649ce8-d8b5-485e-b126-dbcc1639689c" width="210" alt="Solipage PDF reader with Warm Paper theme and highlight toolbar" /> | <img src="https://github.com/user-attachments/assets/92493806-9294-48ca-8e3c-a3aba676681c" width="210" alt="Solipage Reading Settings sheet" /> |
+| Continue Reading, Recently Opened & Quick Access | Offline document grid, search & format filters | Warm Paper mode with multi-line highlight toolbar | Presets, appearance, desk tone & page transitions |
+
+| Notes & Highlights | Collections | Reading Statistics |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/a503df28-00ba-4c7f-afbf-e85d7c136253" width="210" alt="Solipage Notes and Highlights screen" /> | <img src="https://github.com/user-attachments/assets/1b5614de-fbbf-4b41-bf21-e4ccb5c9b639" width="210" alt="Solipage Collections screen" /> | <img src="https://github.com/user-attachments/assets/b2b6059d-808c-4214-98f5-5b9b8c4aeea3" width="210" alt="Solipage Reading Statistics screen" /> |
+| Unified highlights, filters, sorting & actions | User-created collections for organizing books | Book comparison bar chart, donut chart & breakdown |
 
 ---
 
