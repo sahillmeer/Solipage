@@ -173,7 +173,6 @@ All documents are opened via Android's Storage Access Framework (SAF). Readium's
 
 ## Known Notes & Limitations
 
-- Release verification has been completed with automated unit tests, R8/resource-shrinking checks, and `apksigner` verification. Physical-device testing of the signed `v0.1.0` release APK is still pending for final confirmation of rendering, EPUB 2/3 & fixed-layout compatibility, `Page Curl`/`3D Flip` transitions, and touch interactions across devices.
 - Native PDF text selection requires Android 15 (API 35+) or Android 12–14 (API 31–34) with S SDK Extension ≥ 13; older devices and scanned PDFs use manual rectangular region highlighting.
 - Only PDF and EPUB formats are supported in `v0.1.0`.
 
